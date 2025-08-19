@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha-Sports Cars Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sports Cars Image Gallery</h1>
+
+  <!-- Gallery -->
+  <div class="gallery" id="gallery"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="closeBtn" onclick="closeLightbox()">✖</span>
+    
+    <img id="mainImg" src="">
+    
+    <div class="controls">
+      <button onclick="prevImg()">⬅ Previous</button>
+      <button onclick="nextImg()">Next ➡</button>
+    </div>
+    
+    <div class="thumbnails" id="thumbs"></div>
+  </div>
+
+  <script src="script.js">
+  </script>
+
+</body>
+</html>
